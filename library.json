@@ -1,0 +1,93 @@
+{
+  "$schema": "https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/schema/library.json",
+  "name": "SmartKV",
+  "version": "1.2.0",
+  "description": "High-performance, low-RAM embedded Key-Value storage engine for ESP8266 and ESP32 with append-only log, Linear Hashing index, TinyLFU+LRU cache, slab memory pool, zero-RAM RLE compression, zero-heap Arduino ::Stream ValueStream, direct readSlice(), CRC-verified streamValue(), C++17 & Arduino String codecs, SharedMount concurrency, std::error_code + ErrorCallback, PROGMEM logs, and ESP32-style logging.",
+  "keywords": [
+    "storage",
+    "key-value",
+    "littlefs",
+    "esp8266",
+    "esp32",
+    "tinylfu",
+    "cache",
+    "compression",
+    "progmem",
+    "embedded",
+    "logging",
+    "cpp17"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohammadnorian/ESP_SmartKV.git"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mohammadnorian/ESP_SmartKV",
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": [
+    "espressif8266",
+    "espressif32",
+    "native"
+  ],
+  "headers": "SmartKV.h",
+  "examples": [
+    {
+      "name": "BasicUsage",
+      "base": "examples/BasicUsage",
+      "files": [
+        "BasicUsage.ino"
+      ]
+    },
+    {
+      "name": "CustomTypes",
+      "base": "examples/CustomTypes",
+      "files": [
+        "CustomTypes.ino"
+      ]
+    },
+    {
+      "name": "MultiInstance",
+      "base": "examples/MultiInstance",
+      "files": [
+        "MultiInstance.ino"
+      ]
+    },
+    {
+      "name": "DiagnosticsAndConfig",
+      "base": "examples/DiagnosticsAndConfig",
+      "files": [
+        "DiagnosticsAndConfig.ino"
+      ]
+    },
+    {
+      "name": "Benchmark",
+      "base": "examples/Benchmark",
+      "files": [
+        "Benchmark.ino"
+      ]
+    },
+    {
+      "name": "StreamingAndSlice",
+      "base": "examples/StreamingAndSlice",
+      "files": [
+        "StreamingAndSlice.ino"
+      ]
+    }
+  ],
+  "export": {
+    "exclude": [
+      ".pio",
+      ".vscode",
+      ".cache"
+    ]
+  },
+  "build": {
+    "flags": [
+      "-std=gnu++17"
+    ],
+    "includeDir": "src",
+    "srcDir": "src"
+  }
+}

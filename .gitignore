@@ -1,0 +1,17 @@
+# PlatformIO build artifacts
+.pio/
+.vscode/
+.cache/
+
+# Compiled outputs
+*.o
+*.elf
+*.bin
+*.map
+*.a
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
